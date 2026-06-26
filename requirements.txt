@@ -1,0 +1,5 @@
+# Core framework
+Django>=4.2.6,<5.0
+
+# Optional/Required helper for Windows timezone support (LTS Django 4.2+)
+tzdata
