@@ -1,0 +1,1 @@
+conda install "django>=4.2.6,<5.0" tzdata -c conda-forge -y
